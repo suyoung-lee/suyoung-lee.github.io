@@ -98,13 +98,9 @@ nav.top.hidden{transform:translateY(-100%)}
 .feat-card .feat-links{display:flex;flex-wrap:wrap;gap:0;font-family:var(--font-mono);font-size:.82rem;text-transform:uppercase;letter-spacing:.1em}
 .feat-card .feat-links a{padding:10px 0;margin-right:22px;color:var(--paper);border-bottom:1px solid var(--moss);transition:color .2s,border-color .2s}
 .feat-card .feat-links a:hover{color:var(--moss)}
-.feat-shots{display:flex;flex-direction:column;gap:16px}
-.feat-shots a{display:block;aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:1px solid rgba(255,255,255,.12);transition:border-color .25s}
-.feat-shots a:hover{border-color:var(--moss)}
-.feat-shots img{display:block;width:100%;height:100%;object-fit:cover}
-.feat-side{font-family:var(--font-display);text-align:right}
-.feat-side .num{font-size:5rem;font-weight:300;color:var(--moss);line-height:1;font-style:italic}
-.feat-side .num-label{font-family:var(--font-mono);font-size:.74rem;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:.14em;margin-top:8px}
+.feat-shot{display:block;aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:1px solid rgba(255,255,255,.12);transition:border-color .25s}
+.feat-shot:hover{border-color:var(--moss)}
+.feat-shot img{display:block;width:100%;height:100%;object-fit:cover}
 
 /* ── Publications ──────────────────────────────────── */
 .pub-list{display:flex;flex-direction:column;gap:0}
@@ -261,10 +257,7 @@ nav.top.hidden{transform:translateY(-100%)}
           <a href="https://aubg.krafton.ai/blog/building-the-aubg-harness.html">Harness</a>
         </div>
       </div>
-      <div class="feat-shots">
-        <a href="https://aubg.krafton.ai/"><img src="https://aubg.krafton.ai/home/clips/sea-cliff-parachute.jpg" alt="An AI agent parachuting onto a resort in PUBG, from AUBG" loading="lazy"></a>
-        <a href="https://aubg.krafton.ai/"><img src="https://aubg.krafton.ai/home/clips/highlight-motorbike.jpg" alt="An AI agent riding a motorbike through a field in PUBG, from AUBG" loading="lazy"></a>
-      </div>
+      <a class="feat-shot" href="https://aubg.krafton.ai/"><img src="images/aubg.jpg" alt="AUBG: an AI agent takes in the screen and game audio of PUBG and acts through keyboard and mouse"></a>
     </div>
     <div class="feat-grid">
       <div class="feat-card">
@@ -276,10 +269,7 @@ nav.top.hidden{transform:translateY(-100%)}
           <a href="https://www.krafton.ai/blog/posts/2026-04-03-prompt-to-policy/prompt-to-policy_en.html">Blog</a>
         </div>
       </div>
-      <div class="feat-side">
-        <div class="num">P2P</div>
-        <div class="num-label">Open-sourced<br>at Krafton AI</div>
-      </div>
+      <a class="feat-shot" href="https://www.krafton.ai/blog/posts/2026-04-03-prompt-to-policy/prompt-to-policy_en.html"><img src="images/prompt2policy.jpg" alt="Behaviors learned with Prompt2Policy, including a high kick, a b-boy spin, a handstand and a backflip sprint"></a>
     </div>
   </div>
 </section>
