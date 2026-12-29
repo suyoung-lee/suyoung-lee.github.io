@@ -89,7 +89,7 @@ nav.top.hidden{transform:translateY(-100%)}
 .featured .wrap{position:relative}
 .featured .label{color:var(--moss)}
 .featured h2{color:var(--paper)}
-.feat-grid{display:grid;grid-template-columns:2fr 1fr;gap:60px;margin-top:30px;align-items:center}
+.feat-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:48px;margin-top:30px;align-items:center}
 @media (max-width:760px){.feat-grid{grid-template-columns:1fr}}
 .feat-card{padding:36px 40px;border:1px solid rgba(255,255,255,.12);border-radius:10px;background:rgba(255,255,255,.02)}
 .feat-card .tag{display:inline-block;padding:4px 12px;border-radius:20px;background:var(--moss);color:var(--paper);font-family:var(--font-mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;margin-bottom:18px}
@@ -98,6 +98,10 @@ nav.top.hidden{transform:translateY(-100%)}
 .feat-card .feat-links{display:flex;flex-wrap:wrap;gap:0;font-family:var(--font-mono);font-size:.82rem;text-transform:uppercase;letter-spacing:.1em}
 .feat-card .feat-links a{padding:10px 0;margin-right:22px;color:var(--paper);border-bottom:1px solid var(--moss);transition:color .2s,border-color .2s}
 .feat-card .feat-links a:hover{color:var(--moss)}
+.feat-shots{display:flex;flex-direction:column;gap:16px}
+.feat-shots a{display:block;aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:1px solid rgba(255,255,255,.12);transition:border-color .25s}
+.feat-shots a:hover{border-color:var(--moss)}
+.feat-shots img{display:block;width:100%;height:100%;object-fit:cover}
 .feat-side{font-family:var(--font-display);text-align:right}
 .feat-side .num{font-size:5rem;font-weight:300;color:var(--moss);line-height:1;font-style:italic}
 .feat-side .num-label{font-family:var(--font-mono);font-size:.74rem;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:.14em;margin-top:8px}
@@ -155,20 +159,6 @@ nav.top.hidden{transform:translateY(-100%)}
 .coda-text p{font-size:1.04rem;color:var(--ink-soft);max-width:54ch}
 .coda-text p+p{margin-top:1.1em}
 .coda-text .eq{font-family:var(--font-display);font-style:italic;font-size:1.25rem;color:var(--moss-deep);display:block;margin:.6em 0;letter-spacing:.01em}
-
-/* ── Aside · Hobby ─────────────────────────────────── */
-.aside-card{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center;padding:36px;background:rgba(255,255,255,.5);border:1px solid var(--rule);border-radius:10px;margin-top:30px;transition:border-color .25s}
-.aside-card:hover{border-color:var(--moss)}
-@media (max-width:760px){.aside-card{grid-template-columns:1fr;gap:24px;padding:24px}}
-.aside-text .tag-row{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
-.aside-text .tag{display:inline-block;padding:3px 10px;border-radius:20px;background:var(--moss-soft);color:var(--moss-deep);font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;font-weight:500}
-.aside-text h3{font-size:1.6rem;margin-bottom:10px;font-family:var(--font-display);font-weight:500}
-.aside-text p{font-size:1rem;color:var(--ink-soft);margin-bottom:18px}
-.aside-text .play-links{display:flex;gap:0;font-family:var(--font-mono);font-size:.78rem;text-transform:uppercase;letter-spacing:.1em}
-.aside-text .play-links a{padding:8px 0;margin-right:22px;color:var(--moss);border-bottom:1px solid var(--moss)}
-.aside-text .play-links a:hover{color:var(--moss-deep);border-bottom-color:var(--moss-deep)}
-.aside-img{width:100%;aspect-ratio:5/3;border-radius:8px;overflow:hidden;background:#1a1a18;border:1px solid var(--rule)}
-.aside-img img{width:100%;height:100%;object-fit:cover}
 
 /* ── Connect / Footer ──────────────────────────────── */
 .connect{background:var(--ink);color:var(--paper);padding:100px 0 60px;border-top:0;position:relative;overflow:hidden}
@@ -271,9 +261,9 @@ nav.top.hidden{transform:translateY(-100%)}
           <a href="https://aubg.krafton.ai/blog/building-the-aubg-harness.html">Harness</a>
         </div>
       </div>
-      <div class="feat-side">
-        <div class="num">AUBG</div>
-        <div class="num-label">1 agent vs. 99 bots<br>Led at Krafton AI</div>
+      <div class="feat-shots">
+        <a href="https://aubg.krafton.ai/"><img src="https://aubg.krafton.ai/home/clips/sea-cliff-parachute.jpg" alt="An AI agent parachuting onto a resort in PUBG, from AUBG" loading="lazy"></a>
+        <a href="https://aubg.krafton.ai/"><img src="https://aubg.krafton.ai/home/clips/highlight-motorbike.jpg" alt="An AI agent riding a motorbike through a field in PUBG, from AUBG" loading="lazy"></a>
       </div>
     </div>
     <div class="feat-grid">
@@ -460,35 +450,6 @@ nav.top.hidden{transform:translateY(-100%)}
         <p>the dot product of <em>M</em> — how we choose to live — and the unseen true direction <em>T</em>. Two things matter: the angle <em>θ</em> between them, and the magnitude <em>|M|</em>.</p>
         <p>I was fortunate to have guidance from two advisors who instilled in me the importance of both — <strong>minimizing |θ|</strong> by choosing the right direction, and <strong>maximizing |M|</strong> by moving with conviction.</p>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── Aside · Hobby ──────────────────────────────────── -->
-<section id="aside">
-  <div class="wrap reveal">
-    <span class="label">Aside</span>
-    <h2>Off the clock — <em>vibe-coding</em> games.</h2>
-    <div class="divider"></div>
-    <p>The same agent harnessing I do at work, I do for fun on weekends — pair-programming with LLMs to ship small games end-to-end.</p>
-    <p style="margin-top:1em">This one has a back-story. I picked up <strong>Go</strong> as a kid and stuck with it long enough to get reasonably serious. During my PhD I worked on <strong>Bayes-adaptive policy optimization</strong> — agents that infer hidden task structure from observation. Stonecode is what falls out when those two things meet.</p>
-    <div class="aside-card">
-      <div class="aside-text">
-        <div class="tag-row">
-          <span class="tag">Side Project</span>
-          <span class="tag">1v1 Web Game</span>
-          <span class="tag">Live</span>
-        </div>
-        <h3>Stonecode</h3>
-        <p>A 1v1 game played on a <em>Go board</em>, but the rule space is enormous: each match has a different hidden scoring rule, and players must adapt and infer it Bayes-adaptively from the score feedback after every move. Built end-to-end with an agentic dev workflow — feature branches, parallel sub-agents for client / server / shared layers, and an automated PR-review loop.</p>
-        <div class="play-links">
-          <a href="https://stonecodegame.com/">Play →</a>
-          <a href="https://github.com/suyoung-lee/game_project">Source</a>
-        </div>
-      </div>
-      <a href="https://stonecodegame.com/" class="aside-img">
-        <img src="images/stonecode.png" alt="Stonecode — discover the hidden rules through play">
-      </a>
     </div>
   </div>
 </section>
