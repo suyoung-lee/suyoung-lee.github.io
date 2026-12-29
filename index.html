@@ -95,7 +95,7 @@ nav.top.hidden{transform:translateY(-100%)}
 .feat-card .tag{display:inline-block;padding:4px 12px;border-radius:20px;background:var(--moss);color:var(--paper);font-family:var(--font-mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;margin-bottom:18px}
 .feat-card h3{color:var(--paper);font-size:2rem;margin-bottom:14px;font-family:var(--font-display);font-weight:400}
 .feat-card p{color:#c4c0b3;font-size:1.04rem;margin-bottom:24px}
-.feat-card .feat-links{display:flex;gap:0;font-family:var(--font-mono);font-size:.82rem;text-transform:uppercase;letter-spacing:.1em}
+.feat-card .feat-links{display:flex;flex-wrap:wrap;gap:0;font-family:var(--font-mono);font-size:.82rem;text-transform:uppercase;letter-spacing:.1em}
 .feat-card .feat-links a{padding:10px 0;margin-right:22px;color:var(--paper);border-bottom:1px solid var(--moss);transition:color .2s,border-color .2s}
 .feat-card .feat-links a:hover{color:var(--moss)}
 .feat-side{font-family:var(--font-display);text-align:right}
@@ -210,7 +210,7 @@ nav.top.hidden{transform:translateY(-100%)}
     <div>
       <span class="label">ML Engineer · Krafton AI · Seoul</span>
       <h1>Suyoung <span class="last">Lee.</span></h1>
-      <p>I build <strong>AI agents that play games</strong> — developing agent harnesses, fine-tuning vision-language-action models and running large-scale distributed RL on games like PUBG at <strong>Krafton</strong>'s Embodied Agent Team. I am also super interested in using AI agents to eliminate bottlenecks in outdated collaborative workflows.</p>
+      <p>I build <strong>AI agents that play games</strong> — developing agent harnesses, fine-tuning vision-language-action models and running large-scale distributed RL on games like PUBG at <strong>Krafton</strong>'s Embodied Agent Team. Most recently I led <a href="https://aubg.krafton.ai/"><strong>AUBG</strong></a>, a public benchmark that drops AI agents into full matches of PUBG. I am also super interested in using AI agents to eliminate bottlenecks in outdated collaborative workflows.</p>
       <p style="margin-top:14px">Before Krafton, I built LLM agents at <strong>Samsung Research</strong>. PhD in EE from <strong>KAIST</strong>, advised by Prof. <a href="https://sites.google.com/view/youngchulsung">Youngchul Sung</a> &amp; Prof. <a href="https://scholar.google.com/citations?user=k-o3JBIAAAAJ&amp;hl=ko&amp;oi=ao">Sae-Young Chung</a>.</p>
       <div class="links">
         <a href="https://scholar.google.com/citations?user=CWbdBy8AAAAJ&hl=en">Scholar</a>
@@ -236,19 +236,19 @@ nav.top.hidden{transform:translateY(-100%)}
         <div class="divider"></div>
       </div>
       <div class="about">
-        <p>My research interests span <strong>AI agents</strong> (agent harnessing, automated research, planning), <strong>reinforcement learning</strong> (meta-RL, generalization, sample efficiency, offline RL), and <strong>vision-language-action models</strong> for gameplay and screen-control agents.</p>
+        <p>My research interests span <strong>AI agents</strong> (agent harnessing, benchmarking, automated research, planning), <strong>reinforcement learning</strong> (meta-RL, generalization, sample efficiency, offline RL), and <strong>vision-language-action models</strong> for gameplay and screen-control agents.</p>
       </div>
     </div>
     <div class="now-list">
       <div class="now-card">
         <div class="meta">Now · Krafton</div>
         <h3>Distributed RL &amp; VLA on PUBG</h3>
-        <p>Large-scale distributed reinforcement learning and vision-language-action model training on PUBG, at the Gameplay AI Team.</p>
+        <p>Large-scale distributed reinforcement learning and vision-language-action model training on PUBG, at the Embodied Agent Team.</p>
       </div>
       <div class="now-card">
-        <div class="meta">Recent · Open Source</div>
-        <h3>Prompt2Policy</h3>
-        <p>Released April 2026 — an LLM-powered system that turns natural-language behavior descriptions into trained RL policies.</p>
+        <div class="meta">Recent · Project Lead</div>
+        <h3>AUBG</h3>
+        <p>Released December 2026 — a benchmark that tests whether AI agents can perceive, plan and survive through a full match of PUBG.</p>
       </div>
     </div>
   </div>
@@ -258,7 +258,24 @@ nav.top.hidden{transform:translateY(-100%)}
 <section class="featured" id="open-source">
   <div class="wrap reveal">
     <span class="label">Featured · Open Source</span>
-    <h2>Describe a behavior. <em>Get a trained policy.</em></h2>
+    <h2>Drop in an agent. <em>See if it survives.</em></h2>
+    <div class="feat-grid">
+      <div class="feat-card">
+        <span class="tag">Released Dec 2026</span>
+        <h3>AUBG: Agent Unknown's BattleGrounds</h3>
+        <p>A benchmark for embodied AI agents, which I led at Krafton AI. Each agent plays a full match of PUBG against 99 bots, seeing the screen, hearing the game audio and acting through keyboard and mouse. One track pauses the game while the agent thinks; the other keeps it running. We launched with 8 frontier models over 740 matches, a public leaderboard and an open-source agent harness.</p>
+        <div class="feat-links">
+          <a href="https://aubg.krafton.ai/">Website</a>
+          <a href="https://github.com/krafton-ai/AUBG">Repository</a>
+          <a href="https://aubg.krafton.ai/blog/introducing-aubg.html">Blog</a>
+          <a href="https://aubg.krafton.ai/blog/building-the-aubg-harness.html">Harness</a>
+        </div>
+      </div>
+      <div class="feat-side">
+        <div class="num">AUBG</div>
+        <div class="num-label">1 agent vs. 99 bots<br>Led at Krafton AI</div>
+      </div>
+    </div>
     <div class="feat-grid">
       <div class="feat-card">
         <span class="tag">Released Apr 2026</span>
